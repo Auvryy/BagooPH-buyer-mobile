@@ -5,7 +5,6 @@ import 'package:flutter/material.dart';
 import '../../app/theme.dart';
 import '../../core/buyer_repository.dart';
 import '../../core/buyer_actions.dart';
-import '../../core/resource_ids.dart';
 import '../../core/web_session.dart';
 import '../../core/widgets.dart';
 import '../../core/catalogue_pages.dart';

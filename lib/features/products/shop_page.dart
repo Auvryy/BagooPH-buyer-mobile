@@ -684,6 +684,8 @@ class _ShopPageState extends State<ShopPage> {
                                   }
                                   if (mounted) {
                                     setState(() {});
+                                  }
+                                  if (context.mounted) {
                                     ScaffoldMessenger.of(context).showSnackBar(
                                       SnackBar(
                                         content: Text(
