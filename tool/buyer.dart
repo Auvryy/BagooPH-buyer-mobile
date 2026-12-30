@@ -73,7 +73,7 @@ Future<void> main(List<String> args) async {
         platform == 'android' &&
         !File('android/key.properties').existsSync()) {
       throw const FormatException(
-        'Android release requires owner signing in ignored android/key.properties. See docs/release-setup.md.',
+        'Android release requires owner signing in ignored android/key.properties.',
       );
     }
     if (command == 'check') {
